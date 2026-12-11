@@ -1,0 +1,11 @@
+{
+  "experiment": "noise_modern_tcn_ETTh1_l0.20_s42",
+  "model": "modern_tcn",
+  "dataset": "ETTh1",
+  "noise_level": 0.2,
+  "seed": 42,
+  "metrics": {
+    "mse": 0.38076825633428085,
+    "mae": 0.40372581531877055
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "experiment": "noise_dlinear_ETTh1_l0.20_s42",
+  "model": "dlinear",
+  "dataset": "ETTh1",
+  "noise_level": 0.2,
+  "seed": 42,
+  "metrics": {
+    "mse": 0.3858697657541528,
+    "mae": 0.4094626688553685
+  }
+}

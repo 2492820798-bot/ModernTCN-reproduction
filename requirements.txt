@@ -1,0 +1,12 @@
+# 固定版本的运行依赖（Python 3.11）
+# GPU 版 PyTorch 需从官方 CUDA 索引安装：
+#   pip install torch==2.5.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+PyYAML==6.0.4
+python-docx==1.2.0
+pytest==9.2.0
+ruff==0.17.6

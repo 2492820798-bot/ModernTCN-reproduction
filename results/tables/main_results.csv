@@ -1,0 +1,9 @@
+dataset,model,model_label,n_seeds,mse_mean,mse_std,mae_mean,mae_std,params,train_time_sec_mean,peak_memory_mb_max
+ETTh1,modern_tcn,ModernTCN,3,0.37528,0.001104,0.396555,0.000555,659054,116.74,1154.8
+ETTh1,dlinear,DLinear,3,0.377858,0.000215,0.4002,0.000167,64704,42.66,43.4
+ETTh1,linear,Linear,3,0.390669,0.000957,0.410144,0.000952,32352,41.86,32.4
+ETTh1,persistence,Persistence,3,1.294371,0.0,0.713181,0.0,0,0.0,0.0
+ETTh2,modern_tcn,ModernTCN,3,0.277544,0.001366,0.340809,0.001089,659054,114.33,1154.8
+ETTh2,dlinear,DLinear,3,0.295994,0.002514,0.360456,0.002918,64704,39.12,43.4
+ETTh2,linear,Linear,3,0.30793,0.001493,0.370275,0.001875,32352,40.22,32.4
+ETTh2,persistence,Persistence,3,0.431657,0.0,0.421621,0.0,0,0.0,0.0

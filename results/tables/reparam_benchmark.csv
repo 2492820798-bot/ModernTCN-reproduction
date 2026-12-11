@@ -1,0 +1,2 @@
+params_before,params_after,latency_ms_before,latency_ms_after,speedup,max_abs_diff,repeats,device
+659054,655470,5.714,3.931,1.454,4.77e-07,30,cuda

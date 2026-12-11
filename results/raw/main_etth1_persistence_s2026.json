@@ -1,0 +1,78 @@
+{
+  "experiment": "main_etth1_persistence_s2026",
+  "config": {
+    "experiment": "main_etth1_persistence",
+    "seed": 2026,
+    "data": {
+      "name": "ETTh1",
+      "path": "data/raw/ETTh1.csv",
+      "seq_len": 336,
+      "pred_len": 96,
+      "train_border": 8640,
+      "val_border": 11520,
+      "test_border": 14400
+    },
+    "model": {
+      "name": "persistence",
+      "params": {}
+    },
+    "train": {
+      "epochs": 1,
+      "batch_size": 512,
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0,
+      "patience": 20,
+      "num_workers": 0,
+      "device": "cuda"
+    }
+  },
+  "metrics": {
+    "mse": 1.2943706162792068,
+    "mae": 0.7131813623514484,
+    "per_channel_mae": [
+      1.2044026574993545,
+      0.5965290489096711,
+      1.2344874511050654,
+      0.5406808103854766,
+      0.8434050819883095,
+      0.3694816501518959,
+      0.20328283642035788
+    ],
+    "inference_time_sec": 0.08009870001114905
+  },
+  "resources": {
+    "trainable_params": 0
+  },
+  "history": [],
+  "data": {
+    "name": "ETTh1",
+    "n_vars": 7,
+    "n_rows": 17420,
+    "train_size": 8209,
+    "val_size": 2785,
+    "test_size": 2785,
+    "seq_len": 336,
+    "pred_len": 96,
+    "scaler_mean": [
+      7.937742233276367,
+      2.021038770675659,
+      5.079770565032959,
+      0.7461858987808228,
+      2.7817623615264893,
+      0.7884531021118164,
+      17.12826156616211
+    ],
+    "scaler_scale": [
+      5.81274938583374,
+      2.090104579925537,
+      5.51879358291626,
+      1.9263793230056763,
+      1.0235226154327393,
+      0.6302366256713867,
+      9.176490783691406
+    ]
+  },
+  "device": "cuda",
+  "torch_version": "2.5.1+cu121",
+  "numpy_version": "2.4.6"
+}

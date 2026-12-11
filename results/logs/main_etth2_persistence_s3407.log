@@ -1,0 +1,4 @@
+2026-12-03 13:23:00 | INFO | 开始实验 main_etth2_persistence_s3407
+2026-12-03 13:23:00 | INFO | 模型 persistence，可训练参数 0
+2026-12-03 13:23:00 | INFO | Persistence 基线无需训练，直接评测
+2026-12-03 13:23:01 | INFO | 实验 main_etth2_persistence_s3407 完成: MSE=0.431657 MAE=0.421621

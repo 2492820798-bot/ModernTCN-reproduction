@@ -1,0 +1,11 @@
+# 运行产物与大文件（原始证据保留在 results/）
+runs/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 报告临时文件
+~$*.docx
+*.tmp
